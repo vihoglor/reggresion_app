@@ -571,7 +571,7 @@
 											"top": 255.5,
 											"width": 156,
 											"height": 9,
-											"text": "Позиция (1-40)",
+											"text": "Позиция (1-100)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -3477,6 +3477,1266 @@
 											"height": 9,
 											"text": "Фактор 40",
 											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "8FB5B624DC0146B8",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "B5D19B763AB84BC7"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 682,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 41",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "61A89E822A37450E",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "CD7D5D18F6984838"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 693,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 42",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "3C81BD80D69244E1",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "946F7462C92B4227"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 704,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 43",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "37A87E0BB2FE4231",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "46D52325419A4E0A"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 715,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 44",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "EDE41FE5141940F8",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "9F6D3AA9D44946BF"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 726,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 45",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "56192BF805F245BC",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "A77EE2B17B334805"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 737,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 46",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "D6860BDDAE944AFB",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "CE970391FB1F4E12"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 748,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 47",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "F3FDF1945AF14D27",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "8B2A3DE006D245C3"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 759,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 48",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "333504088F0445C3",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "8B5A888BA5E44CE5"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 770,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 49",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "6CF347F7D2FB4A82",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "FD3A4ED70DF14F1A"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 781,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 50",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "222FAB9646DA4B75",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "4AFBECF2DAFC4644"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 792,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 51",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "33419ACED6EB4D03",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "38E2CCE50DFC42B7"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 803,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 52",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "DFD204B6B4FC4F64",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "4E1115E8AF3D426C"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 814,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 53",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "16E4D337005F46F2",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "D1DDF82CA6984DE0"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 825,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 54",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "C8D72BE0A1F84AB5",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "1B83BD8ED90649EB"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 836,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 55",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "283ED4C2E2C6434B",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "D104089C55034DD6"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 847,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 56",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "A1742254A3A141AF",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "6D68556321C747C3"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 858,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 57",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "85869C3E0F8B4A3F",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "5EDAE73BAACF4EC3"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 869,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 58",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "49A51F1EFFA3431F",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "D54468B017904804"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 880,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 59",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "DF47D8C2D97C4CE3",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "CE6118BDC7354988"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 891,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 60",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "F538894AA2E14142",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "B10A0AB5B12446DD"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 902,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 61",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "5F76B310180B4A1F",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "D0F2FAB703D1472B"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 913,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 62",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "877DB1248A314807",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "E96EA68965F4497B"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 924,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 63",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "13962220B99F4A79",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "1B6F3E08C144487D"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 935,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 64",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "F96D75B3C25142B4",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "FB1C37F9FA334464"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 946,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 65",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "2F5DB58D253B488B",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "7BA4C0CE30E84E0E"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 957,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 66",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "40AC817F2E194F9F",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "E73B09DC5397456F"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 968,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 67",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "0281FDC3328B4F62",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "EA7D7FB223574349"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 979,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 68",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "FE269D9AD295450B",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "C982461CF2D54ED6"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 990,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 69",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "C42104D40AD04752",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "7D61119FCE4F4A01"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1001,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 70",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "59654F313BD14C34",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "D75ADF76CA194823"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1012,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 71",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "DB2EA39DF71340C1",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "352E43EB1D374A8A"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1023,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 72",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "E30D2F03F9404DAD",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "323595EF0D3E4EEF"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1034,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 73",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "A709F7FA6A1A4A6C",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "BB3AB62379E74D4C"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1045,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 74",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "B9973CA36B484526",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "C90431B23D3F41A6"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1056,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 75",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "E9708786836B4816",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "6527F0C3D1DD49F3"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1067,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 76",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "41489B9C67CD4602",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "EFF0023050E14B8D"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1078,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 77",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "9C5CEA41778E48F9",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "1AAAF90FDA9B4E41"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1089,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 78",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "66BFF35B86344E9C",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "9E62E6B71C7F409C"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1100,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 79",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "BD96A6AA9B6840E2",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "0F23A682A2674500"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1111,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 80",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "132FFB6A1FE8416C",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "32A350FB5C1546EE"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1122,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 81",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "D9462D5A8C6C49F7",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "66F85F81EAFC48FE"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1133,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 82",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "0E5DEC88F7D44CF9",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "8C286E6EA5104FFA"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1144,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 83",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "7A17E3FC7C0D456B",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "2DD33729F0B141F9"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1155,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 84",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "6840FEA3EDD64DB0",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "2C809B1677AF4FCF"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1166,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 85",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "6F20C245D6074D31",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "3215916FEEF74250"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1177,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 86",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "57997A7BC03B4801",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "7BE73900FEA1444F"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1188,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 87",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "6A77DBCA67C74A31",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "8CCC9DA944A84C3D"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1199,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 88",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "EE73AC65EAAB4D26",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "81F26DF411C14629"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1210,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 89",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "081F98E586F5466E",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "76F14074FCE84FB9"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1221,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 90",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "AAFA319DFF1D48F8",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "1E0C2E379E2548B3"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1232,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 91",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "8EDC2A0B86C64918",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "20538931ED814925"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1243,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 92",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "259CB8BDA28B43BB",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "E9EFB6C1E2AB4688"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1254,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 93",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "D09FCD40B16D42CB",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "34B34BDD22E84E33"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1265,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 94",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "318F8933D8B04E49",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "205B661561B94232"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1276,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 95",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "57D86DBEA5544221",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "961EBCEC519E471D"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1287,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 96",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "76340C4153384423",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "59FC7B6F1E2C4439"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1298,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 97",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "E7B3C0EDC6F54901",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "AADA6E3147B446A2"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1309,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 98",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "6D4BCDD72BF64AE9",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "D230800ADCA34E17"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1320,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 99",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "DE5F9BF1D7014B10",
+											"_parent": {
+												"$ref": "C878931FA29747A1"
+											},
+											"model": {
+												"$ref": "0E728A76847A4CB7"
+											},
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 125,
+											"top": 1331,
+											"width": 261,
+											"height": 9,
+											"text": "Фактор 100",
+											"horizontalAlignment": 0
 										}
 									],
 									"fillColor": "#FFFFFF",
@@ -3487,7 +4747,7 @@
 									"left": 120,
 									"top": 215,
 									"width": 271,
-									"height": 470
+									"height": 1130
 								},
 								{
 									"_type": "UMLOperationCompartmentView",
@@ -3538,7 +4798,7 @@
 							"left": 120,
 							"top": 194,
 							"width": 270,
-							"height": 499.5,
+							"height": 1159.5,
 							"showVisibility": false,
 							"showProperty": false,
 							"showType": false,
@@ -8137,7 +9397,7 @@
 											"top": 320,
 											"width": 168,
 											"height": 9,
-											"text": "Позиция (1-40)",
+											"text": "Позиция (1-100)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -13589,7 +14849,7 @@
 											"top": 576,
 											"width": 134.73876953125,
 											"height": 9,
-											"text": "Позиция (1-40)",
+											"text": "Позиция (1-100)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -14840,6 +16100,1326 @@
 											"width": 254,
 											"height": 9,
 											"text": "Фактор 40",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "1A9A46E21C97430C",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "B5D19B763AB84BC7"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 61,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 41",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "01F4502A257E4CCD",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "CD7D5D18F6984838"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 72,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 42",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "8291D0810FEF45FF",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "946F7462C92B4227"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 83,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 43",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "D3090427D26446A6",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "46D52325419A4E0A"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 94,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 44",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "878ED13CDDAD412D",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "9F6D3AA9D44946BF"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 105,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 45",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "3E51BE04DCCA4E6F",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "A77EE2B17B334805"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 116,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 46",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "868A32B9343447CC",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "CE970391FB1F4E12"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 127,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 47",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "6C539A628BEB4A7E",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "8B2A3DE006D245C3"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 138,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 48",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "06ECFD7ADC41427E",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "8B5A888BA5E44CE5"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 149,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 49",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "841499AE0CC84594",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "FD3A4ED70DF14F1A"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 160,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 50",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "FEB5BF693CDA415F",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "4AFBECF2DAFC4644"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 171,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 51",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "F4F352A0D59F4D34",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "38E2CCE50DFC42B7"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 182,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 52",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "6C999FB93B604095",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "4E1115E8AF3D426C"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 193,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 53",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "D2DFF23A42E346ED",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "D1DDF82CA6984DE0"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 204,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 54",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "8EC0488F3A7840E6",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "1B83BD8ED90649EB"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 215,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 55",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "A8D8B4E781014392",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "D104089C55034DD6"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 226,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 56",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "0FFA12B4D6C441C0",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "6D68556321C747C3"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 237,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 57",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "D8E7F97F577C4CBC",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "5EDAE73BAACF4EC3"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 248,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 58",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "A824F4D871D34F74",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "D54468B017904804"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 259,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 59",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "B11D7829501B4743",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "CE6118BDC7354988"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 270,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 60",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "FBC54D687FE04722",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "B10A0AB5B12446DD"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 281,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 61",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "5A0BF258479646DF",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "D0F2FAB703D1472B"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 292,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 62",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "71651F4122644FD9",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "E96EA68965F4497B"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 303,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 63",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "6A74B7DC01784194",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "1B6F3E08C144487D"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 314,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 64",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "60FA45C43E74425B",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "FB1C37F9FA334464"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 325,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 65",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "A6EF17E36B5F4B50",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "7BA4C0CE30E84E0E"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 336,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 66",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "E892880BB77C417C",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "E73B09DC5397456F"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 347,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 67",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "903EE8D22E394220",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "EA7D7FB223574349"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 358,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 68",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "256FC42592A64993",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "C982461CF2D54ED6"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 369,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 69",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "98E044C2590640BA",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "7D61119FCE4F4A01"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 380,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 70",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "A461FBB4A39F4B65",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "D75ADF76CA194823"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 391,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 71",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "FD709BEB04DB4F7D",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "352E43EB1D374A8A"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 402,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 72",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "D1213C8089F04822",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "323595EF0D3E4EEF"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 413,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 73",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "D32E84E130034350",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "BB3AB62379E74D4C"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 424,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 74",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "C78ECFAE7EA245AA",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "C90431B23D3F41A6"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 435,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 75",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "344E5CB86EAF470A",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "6527F0C3D1DD49F3"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 446,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 76",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "15CB95F18F194DCF",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "EFF0023050E14B8D"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 457,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 77",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "89172CCF6CB54D23",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "1AAAF90FDA9B4E41"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 468,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 78",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "554702ADAA104726",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "9E62E6B71C7F409C"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 479,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 79",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "27C5C79568B54780",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "0F23A682A2674500"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 490,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 80",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "5FE1E212654A4442",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "32A350FB5C1546EE"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 501,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 81",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "1031B92BA32648BA",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "66F85F81EAFC48FE"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 512,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 82",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "B811FA7DF04644D6",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "8C286E6EA5104FFA"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 523,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 83",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "25E0AA57D0C24C5C",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "2DD33729F0B141F9"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 534,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 84",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "46D1B8DC15144C2A",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "2C809B1677AF4FCF"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 545,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 85",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "5502B8EE62234F8C",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "3215916FEEF74250"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 556,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 86",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "F1242FD5DCD4436D",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "7BE73900FEA1444F"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 567,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 87",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "038A67635E1D4529",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "8CCC9DA944A84C3D"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 578,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 88",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "0D48B2E57B6C4D70",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "81F26DF411C14629"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 589,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 89",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "7D68A55D16A34564",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "76F14074FCE84FB9"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 600,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 90",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "7ED4746F7F2847F6",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "1E0C2E379E2548B3"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 611,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 91",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "AA6D685B22D14261",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "20538931ED814925"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 622,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 92",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "B225BD95D5124529",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "E9EFB6C1E2AB4688"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 633,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 93",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "97DDD50F88204D72",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "34B34BDD22E84E33"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 644,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 94",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "3D88B1B497074B3C",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "205B661561B94232"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 655,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 95",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "436A479B8B2C459E",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "961EBCEC519E471D"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 666,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 96",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "816874361B814865",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "59FC7B6F1E2C4439"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 677,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 97",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "986ECF1515584231",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "AADA6E3147B446A2"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 688,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 98",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "A9926B5D7D704823",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "D230800ADCA34E17"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 699,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 99",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "CEA13DDE53BF4652",
+											"_parent": {
+												"$ref": "BA15CDBC8AC04EE6"
+											},
+											"model": {
+												"$ref": "0E728A76847A4CB7"
+											},
+											"visible": false,
+											"fillColor": "#FFFFFF",
+											"font": "Arial;9;0",
+											"parentStyle": true,
+											"showShadow": false,
+											"containerExtending": true,
+											"left": 1055,
+											"top": 710,
+											"width": 254,
+											"height": 9,
+											"text": "Фактор 100",
 											"horizontalAlignment": 0
 										}
 									],
@@ -22516,7 +25096,7 @@
 											"top": 482,
 											"width": 134.73876953125,
 											"height": 9,
-											"text": "Позиция (1-40)",
+											"text": "Позиция (1-100)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -27249,7 +29829,7 @@
 							"_parent": {
 								"$ref": "AAAAAAAAAAAAAAAE"
 							},
-							"name": "Позиция (1-40)",
+							"name": "Позиция (1-100)",
 							"type": "INTEGER"
 						},
 						{
@@ -27849,6 +30429,546 @@
 								"$ref": "AAAAAAAAAAAAAAAG"
 							},
 							"name": "Фактор 40",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "B5D19B763AB84BC7",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 41",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "CD7D5D18F6984838",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 42",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "946F7462C92B4227",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 43",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "46D52325419A4E0A",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 44",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "9F6D3AA9D44946BF",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 45",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "A77EE2B17B334805",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 46",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "CE970391FB1F4E12",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 47",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "8B2A3DE006D245C3",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 48",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "8B5A888BA5E44CE5",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 49",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "FD3A4ED70DF14F1A",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 50",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "4AFBECF2DAFC4644",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 51",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "38E2CCE50DFC42B7",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 52",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "4E1115E8AF3D426C",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 53",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "D1DDF82CA6984DE0",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 54",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "1B83BD8ED90649EB",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 55",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "D104089C55034DD6",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 56",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "6D68556321C747C3",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 57",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "5EDAE73BAACF4EC3",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 58",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "D54468B017904804",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 59",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "CE6118BDC7354988",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 60",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "B10A0AB5B12446DD",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 61",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "D0F2FAB703D1472B",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 62",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "E96EA68965F4497B",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 63",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "1B6F3E08C144487D",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 64",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "FB1C37F9FA334464",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 65",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "7BA4C0CE30E84E0E",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 66",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "E73B09DC5397456F",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 67",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "EA7D7FB223574349",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 68",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "C982461CF2D54ED6",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 69",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "7D61119FCE4F4A01",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 70",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "D75ADF76CA194823",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 71",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "352E43EB1D374A8A",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 72",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "323595EF0D3E4EEF",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 73",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "BB3AB62379E74D4C",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 74",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "C90431B23D3F41A6",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 75",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "6527F0C3D1DD49F3",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 76",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "EFF0023050E14B8D",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 77",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "1AAAF90FDA9B4E41",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 78",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "9E62E6B71C7F409C",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 79",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "0F23A682A2674500",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 80",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "32A350FB5C1546EE",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 81",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "66F85F81EAFC48FE",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 82",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "8C286E6EA5104FFA",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 83",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "2DD33729F0B141F9",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 84",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "2C809B1677AF4FCF",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 85",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "3215916FEEF74250",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 86",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "7BE73900FEA1444F",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 87",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "8CCC9DA944A84C3D",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 88",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "81F26DF411C14629",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 89",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "76F14074FCE84FB9",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 90",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "1E0C2E379E2548B3",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 91",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "20538931ED814925",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 92",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "E9EFB6C1E2AB4688",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 93",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "34B34BDD22E84E33",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 94",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "205B661561B94232",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 95",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "961EBCEC519E471D",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 96",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "59FC7B6F1E2C4439",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 97",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AADA6E3147B446A2",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 98",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "D230800ADCA34E17",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 99",
+							"type": "NUMERIC"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "0E728A76847A4CB7",
+							"_parent": {
+								"$ref": "AAAAAAAAAAAAAAAG"
+							},
+							"name": "Фактор 100",
 							"type": "NUMERIC"
 						}
 					]

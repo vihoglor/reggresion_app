@@ -12,7 +12,7 @@ CREATE TABLE IF NOT EXISTS Dataset (
 CREATE TABLE IF NOT EXISTS Feature (
     feature_id INTEGER PRIMARY KEY AUTOINCREMENT,
     dataset_id INTEGER NOT NULL,
-    position INTEGER NOT NULL CHECK(position BETWEEN 1 AND 40),
+    position INTEGER NOT NULL CHECK(position BETWEEN 1 AND 100),
     source_column TEXT NOT NULL,
     display_name TEXT NOT NULL,
     data_type TEXT NOT NULL,
@@ -49,10 +49,21 @@ CREATE TABLE IF NOT EXISTS Observation (
     factor_26 NUMERIC, factor_27 NUMERIC, factor_28 NUMERIC, factor_29 NUMERIC, factor_30 NUMERIC,
     factor_31 NUMERIC, factor_32 NUMERIC, factor_33 NUMERIC, factor_34 NUMERIC, factor_35 NUMERIC,
     factor_36 NUMERIC, factor_37 NUMERIC, factor_38 NUMERIC, factor_39 NUMERIC, factor_40 NUMERIC,
+    factor_41 NUMERIC, factor_42 NUMERIC, factor_43 NUMERIC, factor_44 NUMERIC, factor_45 NUMERIC,
+    factor_46 NUMERIC, factor_47 NUMERIC, factor_48 NUMERIC, factor_49 NUMERIC, factor_50 NUMERIC,
+    factor_51 NUMERIC, factor_52 NUMERIC, factor_53 NUMERIC, factor_54 NUMERIC, factor_55 NUMERIC,
+    factor_56 NUMERIC, factor_57 NUMERIC, factor_58 NUMERIC, factor_59 NUMERIC, factor_60 NUMERIC,
+    factor_61 NUMERIC, factor_62 NUMERIC, factor_63 NUMERIC, factor_64 NUMERIC, factor_65 NUMERIC,
+    factor_66 NUMERIC, factor_67 NUMERIC, factor_68 NUMERIC, factor_69 NUMERIC, factor_70 NUMERIC,
+    factor_71 NUMERIC, factor_72 NUMERIC, factor_73 NUMERIC, factor_74 NUMERIC, factor_75 NUMERIC,
+    factor_76 NUMERIC, factor_77 NUMERIC, factor_78 NUMERIC, factor_79 NUMERIC, factor_80 NUMERIC,
+    factor_81 NUMERIC, factor_82 NUMERIC, factor_83 NUMERIC, factor_84 NUMERIC, factor_85 NUMERIC,
+    factor_86 NUMERIC, factor_87 NUMERIC, factor_88 NUMERIC, factor_89 NUMERIC, factor_90 NUMERIC,
+    factor_91 NUMERIC, factor_92 NUMERIC, factor_93 NUMERIC, factor_94 NUMERIC, factor_95 NUMERIC,
+    factor_96 NUMERIC, factor_97 NUMERIC, factor_98 NUMERIC, factor_99 NUMERIC, factor_100 NUMERIC,
     UNIQUE(observation_id, version_id),
     FOREIGN KEY(version_id) REFERENCES DataVersion(version_id) ON DELETE CASCADE
 );
-CREATE INDEX IF NOT EXISTS idx_observation_version ON Observation(version_id);
 
 CREATE TABLE IF NOT EXISTS Task (
     task_id INTEGER PRIMARY KEY AUTOINCREMENT,

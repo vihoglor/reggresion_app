@@ -8,7 +8,7 @@ from PySide6.QtWidgets import (
     QMainWindow, QWidget, QVBoxLayout, QHBoxLayout, QGridLayout, QFrame,
     QLabel, QPushButton, QFileDialog, QLineEdit, QTextEdit, QComboBox,
     QTableWidget, QTableWidgetItem, QHeaderView, QMessageBox, QProgressDialog,
-    QFormLayout, QSizePolicy
+    QFormLayout, QSizePolicy, QSplitter, QAbstractItemView
 )
 
 from database.db import Database
@@ -142,25 +142,35 @@ class MainWindow(QMainWindow):
             metrics_grid.addWidget(card, 0, i)
         root.addLayout(metrics_grid)
 
-        tables = QHBoxLayout()
-        tables.setSpacing(14)
+        tables = QSplitter(Qt.Orientation.Horizontal)
+        tables.setChildrenCollapsible(False)
+        tables.setHandleWidth(8)
         feature_card, feature_layout = self._card("Структура признаков")
+        feature_card.setMinimumWidth(250)
         self.feature_table = QTableWidget(0, 4)
         self.feature_table.setHorizontalHeaderLabels(["№", "Признак", "Тип", "Пропуски"])
         self._configure_table(self.feature_table)
         self.feature_table.horizontalHeader().setSectionResizeMode(1, QHeaderView.ResizeMode.Stretch)
         feature_layout.addWidget(self.feature_table)
-        tables.addWidget(feature_card, 2)
+        tables.addWidget(feature_card)
 
         preview_card, preview_layout = self._card("Предпросмотр данных")
+        preview_card.setMinimumWidth(560)
         self.preview_label = QLabel("После загрузки здесь появятся первые строки датасета.")
         self.preview_label.setObjectName("Muted")
         preview_layout.addWidget(self.preview_label)
         self.preview_table = QTableWidget(0, 0)
         self._configure_table(self.preview_table)
+        self.preview_table.horizontalHeader().setSectionResizeMode(QHeaderView.ResizeMode.Interactive)
+        self.preview_table.horizontalHeader().setMinimumSectionSize(90)
+        self.preview_table.horizontalHeader().setDefaultSectionSize(125)
+        self.preview_table.setHorizontalScrollMode(QAbstractItemView.ScrollMode.ScrollPerPixel)
         preview_layout.addWidget(self.preview_table)
-        tables.addWidget(preview_card, 3)
-        root.addLayout(tables, 1)
+        tables.addWidget(preview_card)
+        tables.setStretchFactor(0, 1)
+        tables.setStretchFactor(1, 3)
+        tables.setSizes([300, 900])
+        root.addWidget(tables, 1)
 
         footer = QHBoxLayout()
         footer.addWidget(QLabel("Переход к вариантам лабораторной работы"))
@@ -264,22 +274,25 @@ class MainWindow(QMainWindow):
             self.feature_ids[row_data["source_column"]] = int(row_data["feature_id"])
 
     def _fill_preview(self, dataframe: pd.DataFrame):
-        columns = list(dataframe.columns[:12])
+        columns = list(dataframe.columns)
         self.preview_table.clear()
         self.preview_table.setColumnCount(len(columns))
-        self.preview_table.setHorizontalHeaderLabels([str(c) for c in columns])
+        self.preview_table.setHorizontalHeaderLabels([str(column) for column in columns])
         preview = dataframe.loc[:, columns].head(12)
         self.preview_table.setRowCount(len(preview))
-        for r, (_, series) in enumerate(preview.iterrows()):
-            for c, value in enumerate(series.tolist()):
+        for row_index, (_, series) in enumerate(preview.iterrows()):
+            for column_index, value in enumerate(series.tolist()):
                 if pd.isna(value):
                     text = "—"
                 else:
                     text = str(value)
-                    if len(text) > 40:
-                        text = text[:37] + "…"
-                self.preview_table.setItem(r, c, QTableWidgetItem(text))
-        self.preview_label.setText(f"Первые {len(preview)} строк · показаны первые {len(columns)} столбцов")
+                    if len(text) > 60:
+                        text = text[:57] + "…"
+                self.preview_table.setItem(row_index, column_index, QTableWidgetItem(text))
+        self.preview_label.setText(
+            f"Первые {len(preview)} строк · показаны все {len(columns)} столбцов. "
+            "Для просмотра крайних столбцов используйте горизонтальную прокрутку."
+        )
 
     def _fill_target_combo(self, result: DatasetImportResult):
         self.target_combo.blockSignals(True)
@@ -350,8 +363,17 @@ class MainWindow(QMainWindow):
             self.name_edit.text().strip(), target_name
         )
         self.regression_window = RegressionWindow(
-            self.import_result.dataframe, self.name_edit.text().strip(),
-            target_name, task_id, "Исходная версия", self
+            dataframe=self.import_result.dataframe,
+            dataset_name=self.name_edit.text().strip(),
+            target=target_name,
+            task_id=task_id,
+            version_id=self.import_result.version_id,
+            feature_ids=self.feature_ids,
+            database=self.database,
+            service=self.service,
+            project_root=self.project_root,
+            version_name="Исходная версия",
+            parent=self,
         )
         self.regression_window.show()
         self.regression_window.raise_()
