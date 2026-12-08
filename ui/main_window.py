@@ -126,7 +126,7 @@ class MainWindow(QMainWindow):
         target_layout.addWidget(self.target_combo)
         self.target_warning = QLabel("")
         self.target_warning.setWordWrap(True)
-        self.target_warning.setStyleSheet("color: #A45B12;")
+        self.target_warning.setStyleSheet("color: #555555;")
         target_layout.addWidget(self.target_warning)
         target_layout.addStretch(1)
         top.addWidget(target_card, 2)

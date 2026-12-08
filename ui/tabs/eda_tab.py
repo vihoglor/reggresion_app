@@ -1254,7 +1254,7 @@ class EdaTab(QWidget):
                 values = pd.to_numeric(self.df[column], errors="coerce").dropna()
                 if values.empty:
                     raise ValueError("В признаке нет числовых значений.")
-                sns.histplot(x=values, bins=30, color="#3B78C8", ax=axis)
+                sns.histplot(x=values, bins=30, color="#4C72B0", ax=axis)
                 axis.set_xlabel(column)
                 axis.set_ylabel("Частота")
                 parameters["bins"] = 30
@@ -1262,7 +1262,7 @@ class EdaTab(QWidget):
                 values = pd.to_numeric(self.df[column], errors="coerce").dropna()
                 if values.empty:
                     raise ValueError("В признаке нет числовых значений.")
-                sns.boxplot(y=values, color="#3B78C8", ax=axis)
+                sns.boxplot(y=values, color="#55A868", ax=axis)
                 axis.set_ylabel(column)
             elif plot_type == "scatterplot":
                 target_column = self.plot_target.currentText()
@@ -1273,7 +1273,7 @@ class EdaTab(QWidget):
                     raise ValueError("Нет пар наблюдений без пропусков для построения графика.")
                 if len(pair) > 10000:
                     pair = pair.sample(10000, random_state=42)
-                sns.scatterplot(data=pair, x=column, y=target_column, color="#3B78C8", alpha=0.35, s=12, ax=axis)
+                sns.scatterplot(data=pair, x=column, y=target_column, color="#4C72B0", alpha=0.35, s=12, ax=axis)
                 axis.set_xlabel(column)
                 axis.set_ylabel(target_column)
                 parameters.update({"target": target_column, "displayed_points": len(pair), "max_points": 10000})
@@ -1285,7 +1285,7 @@ class EdaTab(QWidget):
                 plot_data = plot_data.loc[plot_data[column].isin(order)]
                 if plot_data.empty:
                     raise ValueError("Нет значений для построения графика.")
-                sns.countplot(data=plot_data, x=column, order=order, color="#3B78C8", ax=axis)
+                sns.countplot(data=plot_data, x=column, order=order, color="#4C72B0", ax=axis)
                 axis.set_xlabel(column)
                 axis.set_ylabel("Количество")
                 axis.tick_params(axis="x", labelrotation=35)
@@ -1298,7 +1298,7 @@ class EdaTab(QWidget):
                 if grouped.empty:
                     raise ValueError("Нет групп, для которых можно рассчитать среднее значение цели.")
                 plot_data = pd.DataFrame({column: grouped.index.astype(str), target_column: grouped.values})
-                sns.barplot(data=plot_data, x=column, y=target_column, order=plot_data[column].tolist(), color="#3B78C8", ax=axis)
+                sns.barplot(data=plot_data, x=column, y=target_column, order=plot_data[column].tolist(), color="#55A868", ax=axis)
                 axis.set_xlabel(column)
                 axis.set_ylabel(f"Среднее {target_column}")
                 axis.tick_params(axis="x", labelrotation=35)
@@ -1310,7 +1310,7 @@ class EdaTab(QWidget):
                     raise ValueError("В признаке нет числовых значений.")
                 if len(values) > 10000:
                     values = values.iloc[::max(1, len(values) // 10000)]
-                sns.lineplot(x=values.index, y=values.values, estimator=None, errorbar=None, linewidth=0.8, color="#3B78C8", ax=axis)
+                sns.lineplot(x=values.index, y=values.values, estimator=None, errorbar=None, linewidth=0.8, color="#DD8452", ax=axis)
                 axis.set_xlabel("Индекс строки")
                 axis.set_ylabel(column)
                 parameters["displayed_points"] = len(values)

@@ -86,11 +86,11 @@ class EvaluationTab(QWidget):
             self.metrics_table.setItem(row, 1, QTableWidgetItem("—" if not np.isfinite(value) else f"{value:.5f}"))
         actual = self.result.actuals[name]; pred = self.result.predictions[name]
         self.figure.clear(); ax = self.figure.add_subplot(111)
-        ax.scatter(actual, pred, alpha=0.35, s=12, label="Прогноз")
+        ax.scatter(actual, pred, alpha=0.35, s=12, color="#4C72B0", label="Прогноз")
         low = float(min(np.min(actual), np.min(pred))); high = float(max(np.max(actual), np.max(pred)))
-        ax.plot([low, high], [low, high], "r--", label="Идеальный прогноз")
+        ax.plot([low, high], [low, high], "--", color="#C44E52", linewidth=1.2, label="Идеальный прогноз")
         ax.set_xlabel("Фактические значения"); ax.set_ylabel("Прогноз")
-        ax.set_title(f"Факт и прогноз — {name.lower()} выборка"); ax.legend(); ax.grid(alpha=0.2)
+        ax.set_title(f"Факт и прогноз — {name.lower()} выборка"); ax.legend(); ax.grid(alpha=0.2, color="#BDBDBD")
         self.figure.tight_layout(); self.canvas.draw_idle()
 
     def _bootstrap(self):
