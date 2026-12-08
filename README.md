@@ -19,7 +19,7 @@
 ## Требования
 
 - Python 3.11 или выше;
-- Windows 10/11, Linux или macOS.
+- Windows 10/11 или Linux.
 
 ## Установка
 
