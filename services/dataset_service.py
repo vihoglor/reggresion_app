@@ -290,6 +290,306 @@ class DatasetService:
             )
             return int(cursor.lastrowid)
 
+    def save_factor_selection(
+        self,
+        task_id: int,
+        version_id: int,
+        selected_features: list[str],
+    ) -> int:
+        """Сохраняет ручной выбор факторов в EDAResult для конкретной версии."""
+        selected = list(dict.fromkeys(str(name) for name in selected_features))
+        with self.database.connect() as connection:
+            task = connection.execute(
+                "SELECT dataset_id, target_feature_id FROM Task WHERE task_id=?", (task_id,)
+            ).fetchone()
+            version = connection.execute(
+                "SELECT dataset_id FROM DataVersion WHERE version_id=?", (version_id,)
+            ).fetchone()
+            if task is None or version is None or int(task["dataset_id"]) != int(version["dataset_id"]):
+                raise ValueError("Задача и версия данных не найдены или относятся к разным датасетам.")
+            target_row = connection.execute(
+                "SELECT source_column FROM Feature WHERE feature_id=?", (int(task["target_feature_id"]),)
+            ).fetchone()
+            active_rows = connection.execute(
+                """SELECT f.source_column FROM Feature f
+                JOIN FeatureStats fs ON fs.feature_id=f.feature_id
+                WHERE f.dataset_id=? AND fs.version_id=?""",
+                (int(task["dataset_id"]), version_id),
+            ).fetchall()
+            active_names = {str(row["source_column"]) for row in active_rows}
+            if target_row is None:
+                raise ValueError("Не найдена целевая переменная задачи.")
+            target_name = str(target_row["source_column"])
+            invalid = [name for name in selected if name not in active_names or name == target_name]
+            if invalid:
+                raise ValueError("Выбраны недоступные факторы или сама целевая переменная: " + ", ".join(invalid))
+            cursor = connection.execute(
+                """INSERT INTO EDAResult(
+                    task_id, version_id, feature_id, target_feature_id, analysis_type,
+                    chart_type, method_parameters, result_path, conclusion
+                ) VALUES (?, ?, NULL, ?, ?, NULL, ?, NULL, ?)""",
+                (
+                    task_id, version_id, int(task["target_feature_id"]), "Ручной выбор факторов",
+                    json.dumps({"selected_features": selected}, ensure_ascii=False),
+                    f"Пользователь вручную выбрал факторов: {len(selected)}.",
+                ),
+            )
+            return int(cursor.lastrowid)
+
+    def load_factor_selection(self, task_id: int, version_id: int) -> list[str]:
+        """Загружает последний сохранённый ручной выбор для указанной версии."""
+        row = self.database.fetchone(
+            """SELECT method_parameters FROM EDAResult
+            WHERE task_id=? AND version_id=? AND analysis_type='Ручной выбор факторов'
+            ORDER BY eda_result_id DESC LIMIT 1""",
+            (task_id, version_id),
+        )
+        if row is None:
+            return []
+        try:
+            payload = json.loads(row["method_parameters"] or "{}")
+        except (TypeError, json.JSONDecodeError):
+            return []
+        selected = payload.get("selected_features", []) if isinstance(payload, dict) else []
+        return [str(name) for name in selected] if isinstance(selected, list) else []
+
+    def save_factor_analysis_results(
+        self,
+        task_id: int,
+        version_id: int,
+        analysis_rows: list[dict[str, Any]],
+        target_threshold: float = 0.30,
+    ) -> int:
+        """Сохраняет рассчитанные Pearson/Spearman в FactorAnalysis и EDAResult."""
+        with self.database.connect() as connection:
+            task = connection.execute(
+                "SELECT dataset_id, target_feature_id FROM Task WHERE task_id=?", (task_id,)
+            ).fetchone()
+            version = connection.execute(
+                "SELECT dataset_id FROM DataVersion WHERE version_id=?", (version_id,)
+            ).fetchone()
+            if task is None or version is None or int(task["dataset_id"]) != int(version["dataset_id"]):
+                raise ValueError("Задача и версия данных не найдены или относятся к разным датасетам.")
+            active_rows = connection.execute(
+                """SELECT f.feature_id, f.source_column FROM Feature f
+                JOIN FeatureStats fs ON fs.feature_id=f.feature_id
+                WHERE f.dataset_id=? AND fs.version_id=?""",
+                (int(task["dataset_id"]), version_id),
+            ).fetchall()
+            active_ids = {str(row["source_column"]): int(row["feature_id"]) for row in active_rows}
+            target_row = connection.execute(
+                "SELECT source_column FROM Feature WHERE feature_id=?", (int(task["target_feature_id"]),)
+            ).fetchone()
+            target_name = str(target_row["source_column"]) if target_row else ""
+            if not target_name:
+                raise ValueError("Не найдена целевая переменная задачи.")
+
+            saved_count = 0
+            for result in analysis_rows:
+                feature_name = str(result.get("feature", ""))
+                feature_id = active_ids.get(feature_name)
+                if feature_id is None or feature_name == target_name:
+                    continue
+                for method, coefficient_key, p_value_key in (
+                    ("pearson", "pearson_r", "pearson_p_value"),
+                    ("spearman", "spearman_rho", "spearman_p_value"),
+                ):
+                    coefficient = result.get(coefficient_key)
+                    p_value = result.get(p_value_key)
+                    if coefficient is None or p_value is None:
+                        continue
+                    coefficient = float(coefficient)
+                    p_value = float(p_value)
+                    recommendation = abs(coefficient) >= float(target_threshold)
+                    metadata = {
+                        "version_id": int(version_id),
+                        "target": target_name,
+                        "sample_size": int(result.get("sample_size", 0)),
+                        "strength": result.get("strength"),
+                        "recommendation": result.get("recommendation"),
+                        "reason": result.get("reason"),
+                    }
+                    connection.execute(
+                        """INSERT INTO FactorAnalysis(
+                            task_id, feature_id, dependency_type, association_strength,
+                            p_value, significance_level, recommended, conclusion
+                        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?)""",
+                        (
+                            task_id, feature_id, method, coefficient, p_value, 0.05,
+                            int(recommendation), json.dumps(metadata, ensure_ascii=False),
+                        ),
+                    )
+                    saved_count += 1
+
+            payload = {
+                "target": target_name,
+                "target_threshold": float(target_threshold),
+                "rows": analysis_rows,
+            }
+            cursor = connection.execute(
+                """INSERT INTO EDAResult(
+                    task_id, version_id, feature_id, target_feature_id, analysis_type,
+                    chart_type, method_parameters, result_path, conclusion
+                ) VALUES (?, ?, NULL, ?, ?, NULL, ?, NULL, ?)""",
+                (
+                    task_id, version_id, int(task["target_feature_id"]), "Анализ факторов и корреляций",
+                    json.dumps(payload, ensure_ascii=False, default=str),
+                    f"Рассчитаны корреляции для {len(analysis_rows)} числовых факторов.",
+                ),
+            )
+            return int(cursor.lastrowid)
+
+    def list_factor_analysis_results(self, task_id: int, version_id: int) -> list[dict[str, Any]]:
+        """Возвращает последние сохранённые результаты корреляционного анализа текущей версии."""
+        rows = self.database.fetchall(
+            """SELECT fa.factor_analysis_id, fa.feature_id, fa.dependency_type,
+                      fa.association_strength, fa.p_value, fa.significance_level,
+                      fa.recommended, fa.conclusion, f.source_column
+            FROM FactorAnalysis fa JOIN Feature f ON f.feature_id=fa.feature_id
+            WHERE fa.task_id=? ORDER BY fa.factor_analysis_id DESC""",
+            (task_id,),
+        )
+        latest: dict[tuple[str, str], dict[str, Any]] = {}
+        for row in rows:
+            try:
+                metadata = json.loads(row["conclusion"] or "{}")
+            except (TypeError, json.JSONDecodeError):
+                continue
+            if not isinstance(metadata, dict) or int(metadata.get("version_id", -1)) != int(version_id):
+                continue
+            key = (str(row["source_column"]), str(row["dependency_type"]))
+            if key not in latest:
+                latest[key] = {
+                    "feature": key[0],
+                    "method": key[1],
+                    "coefficient": row["association_strength"],
+                    "p_value": row["p_value"],
+                    "significance_level": row["significance_level"],
+                    "recommended": bool(row["recommended"]) if row["recommended"] is not None else False,
+                    "metadata": metadata,
+                }
+        return list(latest.values())
+
+    def save_hypothesis_result(
+        self,
+        task_id: int,
+        version_id: int,
+        feature_name: str,
+        result: dict[str, Any],
+        statement: str,
+        null_hypothesis: str,
+        alternative_hypothesis: str,
+    ) -> tuple[int, int]:
+        """Сохраняет анализ фактора и пользовательскую гипотезу в двух утверждённых сущностях."""
+        with self.database.connect() as connection:
+            task = connection.execute(
+                "SELECT dataset_id, target_feature_id FROM Task WHERE task_id=?", (task_id,)
+            ).fetchone()
+            version = connection.execute(
+                "SELECT dataset_id FROM DataVersion WHERE version_id=?", (version_id,)
+            ).fetchone()
+            if task is None or version is None or int(task["dataset_id"]) != int(version["dataset_id"]):
+                raise ValueError("Задача и версия данных не найдены или относятся к разным датасетам.")
+            feature = connection.execute(
+                """SELECT f.feature_id FROM Feature f
+                JOIN FeatureStats fs ON fs.feature_id=f.feature_id
+                WHERE f.dataset_id=? AND f.source_column=? AND fs.version_id=?""",
+                (int(task["dataset_id"]), feature_name, version_id),
+            ).fetchone()
+            if feature is None:
+                raise ValueError("Выбранный фактор отсутствует в текущей версии данных.")
+            metadata = {
+                "version_id": int(version_id),
+                "sample_size": int(result["sample_size"]),
+                "coefficient": float(result["coefficient"]),
+                "method": str(result["method"]),
+                "target": str(result["target"]),
+            }
+            cursor = connection.execute(
+                """INSERT INTO FactorAnalysis(
+                    task_id, feature_id, dependency_type, association_strength,
+                    p_value, significance_level, recommended, conclusion
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?)""",
+                (
+                    task_id, int(feature["feature_id"]), str(result["method"]),
+                    float(result["coefficient"]), float(result["p_value"]),
+                    float(result["alpha"]), int(abs(float(result["coefficient"])) >= 0.30),
+                    json.dumps(metadata, ensure_ascii=False),
+                ),
+            )
+            factor_analysis_id = int(cursor.lastrowid)
+            recommendation = abs(float(result["coefficient"])) >= 0.30
+            hypothesis_metadata = {
+                **metadata,
+                "recommendation": "Кандидат для рассмотрения" if recommendation else "Низкий приоритет по корреляции",
+                "reason": "Рекомендация основана на модуле коэффициента корреляции; окончательный выбор остаётся за пользователем.",
+                "strength": None,
+                "conclusion": str(result["conclusion"]),
+            }
+            cursor = connection.execute(
+                """INSERT INTO Hypothesis(
+                    factor_analysis_id, hypothesis_type, statement, test_method,
+                    null_hypothesis, alternative_hypothesis, test_statistic,
+                    p_value, significance_level, decision, conclusion
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+                (
+                    factor_analysis_id, "Связь фактора с целевой переменной", statement.strip(),
+                    str(result["method"]), null_hypothesis.strip(), alternative_hypothesis.strip(),
+                    float(result["test_statistic"]), float(result["p_value"]),
+                    float(result["alpha"]), str(result["decision"]),
+                    json.dumps(hypothesis_metadata, ensure_ascii=False),
+                ),
+            )
+            hypothesis_id = int(cursor.lastrowid)
+            connection.execute(
+                """INSERT INTO EDAResult(
+                    task_id, version_id, feature_id, target_feature_id, analysis_type,
+                    chart_type, method_parameters, result_path, conclusion
+                ) VALUES (?, ?, ?, ?, ?, NULL, ?, NULL, ?)""",
+                (
+                    task_id, version_id, int(feature["feature_id"]), int(task["target_feature_id"]),
+                    "Проверка корреляционной гипотезы",
+                    json.dumps({
+                        "hypothesis_id": hypothesis_id,
+                        "statement": statement,
+                        "null_hypothesis": null_hypothesis,
+                        "alternative_hypothesis": alternative_hypothesis,
+                        **result,
+                    }, ensure_ascii=False),
+                    str(result["conclusion"]),
+                ),
+            )
+            return factor_analysis_id, hypothesis_id
+
+    def list_hypothesis_results(self, task_id: int, version_id: int) -> list[dict[str, Any]]:
+        """Возвращает сохранённые гипотезы для текущей версии, сохраняя историю в SQLite."""
+        rows = self.database.fetchall(
+            """SELECT h.hypothesis_id, h.statement, h.test_method, h.null_hypothesis,
+                      h.alternative_hypothesis, h.test_statistic, h.p_value,
+                      h.significance_level, h.decision, h.conclusion,
+                      f.source_column AS feature
+            FROM Hypothesis h
+            JOIN FactorAnalysis fa ON fa.factor_analysis_id=h.factor_analysis_id
+            JOIN Feature f ON f.feature_id=fa.feature_id
+            WHERE fa.task_id=? ORDER BY h.hypothesis_id DESC""",
+            (task_id,),
+        )
+        result = []
+        for row in rows:
+            item = dict(row)
+            try:
+                metadata = json.loads(item.get("conclusion") or "{}")
+            except (TypeError, json.JSONDecodeError):
+                continue
+            if not isinstance(metadata, dict) or int(metadata.get("version_id", -1)) != int(version_id):
+                continue
+            item["sample_size"] = metadata.get("sample_size")
+            item["coefficient"] = metadata.get("coefficient")
+            item["target"] = metadata.get("target")
+            item["conclusion_text"] = metadata.get("conclusion", "")
+            result.append(item)
+        return result
+
     def list_versions(self, task_id: int) -> list[dict[str, Any]]:
         """Возвращает историю фактически созданных версий, не смешивая её с отложенными планами."""
         rows = self.database.fetchall(
